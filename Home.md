@@ -11,7 +11,6 @@ SlimHUD was born after the release of iOS 13 in which the volume hud finally cha
 SlimHUD aims to bring on your Mac the same GUI experience we already have on our iPhones and iPads.
 
 
-<a name="problem" />
 
 ## Learn More
 
