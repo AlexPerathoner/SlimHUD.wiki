@@ -12,6 +12,7 @@ SlimHUD aims to bring on your Mac the same GUI experience we already have on our
 
 
 <a name="problem" />
+
 ## Learn More
 
 Check out the other pages of this wiki to learn everything about SlimHUD - Cyanocitta
