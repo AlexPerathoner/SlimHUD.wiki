@@ -2,7 +2,7 @@
 
 The settings window is divided into two parts, the first of which is divided again into three tabs.
 <br>The user can interact with the left side, while the right shows a live preview of the changes he's applying.
-![window](https://github.com/AlexPerathoner/SlimHUD/blob/SettingsWithView/Screens/newSettings.png)
+![window](https://github.com/AlexPerathoner/SlimHUD/blob/SettingsWithView/Screens/settingsWindow.png)
 
 Note that while the settings window is open the volume bar will always be shown, to give an additional preview.
 
