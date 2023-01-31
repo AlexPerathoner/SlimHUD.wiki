@@ -1,5 +1,5 @@
 
-## How Does SlimHUD Work?
+## How does SlimHUD work?
 
-When SlimHUD is launched a series of observers are set up.
-For instance there is one that checks whenever you press one of the volume up/down keys. When this happens a window with a progress bar is created and displayed.<br>The look of this window (the HUD) is completely up to the user, who can customise it in the settings.
+When SlimHUD is launched, a series of observers are set up.
+For instance, one of these observers checks whenever a volume up or down key has been pressed. When this happens, a progress bar is created and displayed. The appearance of this bar (known as "the HUD") is completely up to the user, who can customise it in the preferences.
