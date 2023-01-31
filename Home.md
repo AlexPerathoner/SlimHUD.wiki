@@ -2,13 +2,13 @@
 
 ### Welcome to the SlimHUD wiki!
 
-## What Is SlimHUD?
+## What is SlimHUD?
 
-SlimHUD is a tiny application that lives in your Mac's Menu Bar. After the installation you probably won't touch it anymore and it will just become part of your workflow.
+SlimHUD is a tiny application that redesigns your brightness and volume HUDs. After the installation you probably won't touch it anymore and it will just become part of your workflow.
 
-SlimHUD was born after the release of iOS 13 in which the volume hud finally changed. On MacOS however, the hud is still the same as ages ago so I decided to create an alternative.
+SlimHUD was born after the release of iOS 13 in which the volume HUD finally changed. On macOS however, the HUD is still the same as ages ago so I decided to create an alternative.
 
-SlimHUD aims to bring on your Mac the same GUI experience we already have on our iPhones and iPads.
+SlimHUD aims to bring to your Mac the same GUI experience we already have on our iPhones and iPads.
 
 
 
