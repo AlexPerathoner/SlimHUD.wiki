@@ -1,6 +1,6 @@
-<img align="right" width="25%" src="https://github.com/AlexPerathoner/SlimHUD/blob/master/Screens/Icon1024.png">
+<img align="right" width="25%" src="https://github.com/AlexPerathoner/SlimHUD/tree/develop/Screens/Icon1024.png">
 
-### Welcome to the SlimHUD wiki!
+**Welcome to the SlimHUD wiki!**
 
 ## What is SlimHUD?
 
