@@ -1,4 +1,4 @@
-<img align="right" width="25%" src="https://github.com/AlexPerathoner/SlimHUD/tree/develop/Screens/Icon1024.png">
+<img align="right" width="25%" src="https://raw.githubusercontent.com/AlexPerathoner/SlimHUD/develop/Screens/Icon1024.png">
 
 **Welcome to the SlimHUD wiki!**
 
