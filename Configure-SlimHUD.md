@@ -50,7 +50,7 @@ You can modify:
 * Whether SlimHUD appears with shadows.
 * Whether SlimHUD uses flat bars.
 * The appearance animation that SlimHUD uses to show and hide itself.  
-Examples of these animations are available on SlimHUD's [readme](https://github.com/AlexPerathoner/SlimHUD).
+Examples of these animations are available on SlimHUD's [readme](https://github.com/AlexPerathoner/SlimHUD/blob/develop/README.md).
   * None: SlimHUD will abruptly show and hide.
   * Slide: SlimHUD will slide in and out.
   * Pop in + fade out: SlimHUD will abruptly show itself and fade out.
