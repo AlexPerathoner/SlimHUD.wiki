@@ -1,32 +1,61 @@
-## All the settings in Cyanocitta:
+## Settings in SlimHUD
 
-The settings window is divided into two parts, the first of which is divided again into three tabs.
-<br>The user can interact with the left side, while the right shows a live preview of the changes he's applying.
-![window](https://github.com/AlexPerathoner/SlimHUD/blob/SettingsWithView/Screens/settingsWindow.png)
+SlimHUD has a preferences window that is accessed by re-opening the application via Finder.  
+It contains four sections: Config, Style, Design, and About.  
+  
+While the preferences window is open, a SlimHUD bar will always be shown to preview any changes.
 
-Note that while the settings window is open the volume bar will always be shown, to give an additional preview.
+### Config
 
-### General
-Here are all the settings that concern the application itself.<br>
-- If you need all the hud you can toggle them individually. This also reduces the cpu's usage.
-- MacOS often changes automatically the brightness level of the screen and keyboard. At the moment SlimHUD is not able to distinguish which inputs are coming from the user and which are from the OS so it will always show the HUD whenever a value changes. To partially solve this issue I have created a "margin-value". SlimHUD will then show the HUD only when the value has changed by more than the given percentage.
-- If you have a MacBook with the TouchBar you probably slide over the volume icon to adjust its level. Unfortunately the classic method used by SlimHUD to detect changes (that is observing if a key has pressed) doesn't work in this case. Therefore you can enable the "Continuous check" which will observe changes instead of key presses. This will add a nice touch without affecting the performances.
-- SlimHUD is supposed to completely replace the system's huds and therefore should always be running. The launch at login option comes you to help in this situation.
+This tab contains all settings that concern any of SlimHUD's behaviors.  
+You can modify:
 
-### Position
-
-- If you think that the size of the bars isn't the right for you, you can change it in this section.
-- You can also choose on which edge of the screen the bars will appear. <br> Note that when you switch the orientation (e.g. from Bottom to Left) and you have the icons enabled, you will have to relaunch the app. A restart button should automatically appear whenever it's necessary.
+* Which side of the screen SlimHUD appears on.
+* Which HUDs are enabled.
+  * Volume
+  * Brightness
+  * Keyboard brightness
+* Whether SlimHUD launches itself on login.
+* Whether SlimHUD continuously checks for changes.
+  * This is recommended for Mac models that have a Touch Bar.
+* The required margin of change for SlimHUD to activate.
+  * Some macOS system processes that modify volume or brightness may accidentally trigger SlimHUD.  
+Changing the margin value can help SlimHUD recognize only user-initiated changes.
 
 ### Style
 
-- Each bar has an icon and a color which. You can customise both.
-- Note that the volume bar has two colors:
-	- The first is the default one, which will be usually used;
-	- The second is used when the volume is muted;
-- You can choose only one background color, which will be used for all bars.
-- You can reset the colors to the default colors by clicking on the reset button.
-- The default colors are translucent so they could sometimes look darker than they are.
+This tab contains all settings for each HUD's color and fill.  
+You can modify:
 
+* The color of a HUD's empty space (its outline).
+* The color of a HUD's fill (active level).
+* The color of a HUD's representative icon (e.g. brightness)
 
+Remember that each HUD has its *own style*.  
+For example, changing the fill of the Volume HUD does not change the fill of the Brightness HUD.  
+For this reason, you must select a HUD to edit at the top of the tab.
 
+Should you want to revert a HUD's appearance to its default settings, click "Reset Style".  
+This will reset bar, fill, and icon colors to their defaults *only* for the selected HUD.
+
+### Design
+
+This tab contains all settings for SlimHUD's appearance.  
+You can modify:
+
+* SlimHUD's length or height (depending on screen placement).
+* SlimHUD's thickness.
+* Whether SlimHUD appears with its respective icon (e.g. a volume icon for the volume HUD).
+* Whether SlimHUD appears with shadows.
+* Whether SlimHUD uses flat bars.
+* The appearance animation that SlimHUD uses to show and hide itself.
+  * None: SlimHUD will abruptly show and hide.
+  * Slide: SlimHUD will slide in and out.
+  * Pop in + fade out: SlimHUD will abruptly show itself and fade out.
+  * Fade: SlimHUD will crossfade in and out.
+  * Grow: SlimHUD will scale in and out.
+  * Shrink: SlimHUD will expand in and out.
+  * Side grow: SlimHUD will scale and slide in and out.  
+
+Should you want to revert a HUD's appearance to its default settings, click "Reset Design".  
+This will reset size, thickness, and design settings to their defaults for *all* HUDs.
