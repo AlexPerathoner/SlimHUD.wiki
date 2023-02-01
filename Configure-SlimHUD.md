@@ -49,7 +49,8 @@ You can modify:
 * Whether SlimHUD appears with its respective icon (e.g. a volume icon for the volume HUD).z
 * Whether SlimHUD appears with shadows.
 * Whether SlimHUD uses flat bars.
-* The appearance animation that SlimHUD uses to show and hide itself.
+* The appearance animation that SlimHUD uses to show and hide itself.  
+Examples of these animations are available on SlimHUD's [readme](https://github.com/AlexPerathoner/SlimHUD).
   * None: SlimHUD will abruptly show and hide.
   * Slide: SlimHUD will slide in and out.
   * Pop in + fade out: SlimHUD will abruptly show itself and fade out.
