@@ -59,3 +59,14 @@ You can modify:
 
 Should you want to revert a HUD's appearance to its default settings, click "Reset Design".  
 This will reset size, thickness, and design settings to their defaults for *all* HUDs.
+
+### About
+
+This tab contains all information about your version of SlimHUD.  
+You can modify:
+
+* Whether SlimHUD automatically checks for updates.
+  * You can also manually check for updates.  
+
+This tab details what version of SlimHUD is installed on your system.  
+There are also links to SlimHUD's Github repository, and an optional Beta update channel.
