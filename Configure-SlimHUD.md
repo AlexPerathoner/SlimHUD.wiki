@@ -2,9 +2,7 @@
 
 <img width="512" alt="Screenshot 2023-01-31 at 7 10 05 PM" src="https://user-images.githubusercontent.com/104660117/215920524-adcf3016-6b23-4feb-9344-284e4f24d8b6.png" align="right">
 
-SlimHUD has a preferences window that is accessed by re-opening the application via Finder.  
-
-It contains four sections: Config, Style, Design, and About.
+SlimHUD has a preferences window that is accessed by re-opening SlimHUD via Finder. It contains four sections: Config, Style, Design, and About.
 
 While the preferences window is open, a SlimHUD bar will always be shown to preview any changes.
 
